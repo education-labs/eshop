@@ -1,7 +1,8 @@
-package com.example.simpleshop.repository;
+package com.example.simpleshop.product.infrastructure;
 
-import com.example.simpleshop.domain.Product;
-import com.example.simpleshop.domain.ProductRepository;
+import com.example.simpleshop.common.infrastructure.SpringDataProductRepository;
+import com.example.simpleshop.product.domain.Product;
+import org.hibernate.sql.ast.tree.expression.Over;
 import org.springframework.stereotype.Repository;
 
 import java.util.List;
@@ -43,4 +44,7 @@ public class ProductRepositoryAdapter implements ProductRepository {
     public List<Product> saveAll(Iterable<Product> products) {
         return jpaRepo.saveAll(products);
     }
+
+    @Override
+    public long count() { return jpaRepo.count(); }
 }

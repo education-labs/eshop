@@ -1,7 +1,7 @@
-package com.example.simpleshop.repository;
+package com.example.simpleshop.order.infrastructure;
 
-import com.example.simpleshop.domain.Order;
-import com.example.simpleshop.domain.OrderRepository;
+import com.example.simpleshop.common.infrastructure.SpringDataOrderRepository;
+import com.example.simpleshop.order.domain.Order;
 import org.springframework.stereotype.Repository;
 
 import java.util.List;
@@ -21,4 +21,7 @@ public class OrderRepositoryAdapter implements OrderRepository {
     public List<Order> findAll() {
         return jpaRepo.findAll();
     }
+
+    @Override
+    public long count() { return jpaRepo.count(); }
 }

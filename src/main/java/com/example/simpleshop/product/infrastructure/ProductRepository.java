@@ -1,4 +1,6 @@
-package com.example.simpleshop.domain;
+package com.example.simpleshop.product.infrastructure;
+
+import com.example.simpleshop.product.domain.Product;
 
 import java.util.List;
 import java.util.Optional;
@@ -11,4 +13,5 @@ public interface ProductRepository {
     List<Product> findByManufacturerAndCategory(String manufacturer, String category);
     Product save(Product product);
     List<Product> saveAll(Iterable<Product> products);
+    long count();
 }

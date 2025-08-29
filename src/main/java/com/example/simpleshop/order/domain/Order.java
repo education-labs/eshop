@@ -1,4 +1,4 @@
-package com.example.simpleshop.domain;
+package com.example.simpleshop.order.domain;
 
 import jakarta.persistence.*;
 import lombok.Data;

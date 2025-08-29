@@ -1,6 +1,10 @@
-package com.example.simpleshop.service;
+package com.example.simpleshop.order.application;
 
-import com.example.simpleshop.domain.*;
+import com.example.simpleshop.order.domain.Order;
+import com.example.simpleshop.order.domain.OrderItem;
+import com.example.simpleshop.order.infrastructure.OrderRepository;
+import com.example.simpleshop.product.domain.Product;
+import com.example.simpleshop.product.infrastructure.ProductRepository;
 import jakarta.transaction.Transactional;
 import org.springframework.stereotype.Service;
 

@@ -1,6 +1,6 @@
-package com.example.simpleshop.web;
+package com.example.simpleshop.cart.api;
 
-import com.example.simpleshop.service.OrderService;
+import com.example.simpleshop.order.application.OrderService;
 import org.springframework.stereotype.Controller;
 import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.GetMapping;

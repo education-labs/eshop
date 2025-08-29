@@ -1,7 +1,7 @@
-package com.example.simpleshop.service;
+package com.example.simpleshop.product.application;
 
-import com.example.simpleshop.domain.Product;
-import com.example.simpleshop.domain.ProductRepository;
+import com.example.simpleshop.product.domain.Product;
+import com.example.simpleshop.product.infrastructure.ProductRepository;
 import org.springframework.stereotype.Service;
 
 import java.util.List;

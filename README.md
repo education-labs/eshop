@@ -5,3 +5,7 @@
 
 ### Modular Monolithic Architecture
 * Branch: modular
+
+### Microservice Architecture
+* Branch: msa
+
